@@ -1,2 +1,0 @@
-# mofta
-index ransowmwer
